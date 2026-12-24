@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-24
+
+### Added
+
+**SKILL.md**
+- Deck cliches: "[X] now sits", "[X] fails on [Y]", present-tense "[X] stalls".
+- Sentence shapes: false present tense.
+
+**Examples (references/examples.md)**
+- Example 15: false present tense.
+
 ## 2026-11-15
 
 ### Changed
