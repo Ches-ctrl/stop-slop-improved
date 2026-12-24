@@ -168,3 +168,18 @@
 > "The draft leaves out things we agreed and the entire agreement clause would wipe out anything the contract doesn't fully restate."
 
 **Changes:** The first fix split one point into two for rhythm, invented a sequence with "then", wrote the speaker out of the deal with "you", and dropped "would" and "fully", which made it shorter and wrong.
+
+---
+
+## Example 15: False Present Tense
+
+AI prose states guesses and findings in a flat present tense with a spatial or agency verb ("lives", "sits", "holds", "leads on", "looks like"). It reads as pat certainty. Use a modal ("might", "could"), an -ing verb, a plural, or an "e.g." in place of the staged scene.
+
+| Before | After |
+|--------|-------|
+| "Where does the risk live?" | "Where might the risk be living?" |
+| "The friction sits in the same five steps in all three chains." | "The frictions sit across five steps in each of the 3 value chains." |
+| "The voice site report leads on value and ease." | "Voice site reports are leading when it comes to value and ease." |
+| "What each agent looks like on a Tuesday morning at a local company" | "What each agent could look like e.g. Tue morning at a local company" |
+
+**Changes:** Swapped flat present-tense statements for modal or -ing verbs. Made singular abstractions plural where the claim covers several things. Replaced the staged "on a Tuesday morning" scene with a plain "e.g.".

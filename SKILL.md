@@ -76,12 +76,16 @@ A rewrite that reads well but gets a role, relationship, number or commitment wr
 | Nouns used as verbs ("baseline London West") | "measure London West's starting point" |
 | Shorthand in reader-facing titles ("W2", "OOS") | "week 2", "out of scope" |
 | Unquantified superlatives ("fastest payback", "no clinical risk", "Europe's first") | The number, or cut it |
+| "[X] now sits [in / with / underneath]" ("the layer underneath them is where the work now sits") | Who does the work and where ("your ops team now does the data cleaning") |
+| "[X] fails on [Y]" ("deployment fails on adoption") | What broke and who caused it ("staff stopped using the tool after week two") |
+| "[X] stalls" in the present tense ("adoption stalls") | Past tense, concrete verb ("sales froze for six weeks", "the board didn't sign off") |
 | navigate, unpack, lean into, landscape, deep dive, circle back | handle, explain, accept, field, analysis, return to |
 
 ### Sentence shapes
 
 - **False agency.** Ideas, steps, priorities, sites, bids, decisions, metrics and processes doing human things: "10 ideas go first", "each step loses", "outsourcing drives both", "German sites show what good looks like", "the bid carries measured results", "the decision emerges". Name who acts, or give the number.
 - **Nominalisations hiding the actor.** "Merge authority is restricted" becomes "only owners can merge".
+- **False present tense.** A guess or finding in a flat present tense with a spatial or agency verb: "where does the risk live?", "the friction sits in", "the pattern holds", "the report leads on", "what X looks like". Use a modal or an -ing verb: "where might the risk be living?" See Example 15 in `references/examples.md`.
 - **Bolt-on "with X -ing".** "Fix billing first, with Ravi signing off every tool" glues a second actor onto the first idea. Split it. "With" is fine when it introduces a direct consequence of the main clause: "EBITDA will fall to £0m, with all 3 contract KPIs missing target."
 - **Reversed or trailing clauses.** The key dependency arrives last as an add-on: "3 priorities go live by March, on a Cardinal integration the pod builds." Put the actor and the dependency first.
 - **Mid-sentence wedges.** A role or aside jammed between verb and object: "Ravi signs it, as Clinical Safety Officer, before it affects a patient." Put the role next to the name.
